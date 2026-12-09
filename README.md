@@ -48,11 +48,11 @@
 ###   3.	Move the z-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the z-axis assembly.
 
 ## OUTPUT
-<img width="1600" height="900" alt="EMPD EXP 5" src="https://github.com/user-attachments/assets/a8e9accb-f506-4394-85f0-bd624e72bad8" />
+<img width="1600" height="900" alt="EMPD EXP 5(1)" src="https://github.com/user-attachments/assets/a1c250e4-e6fe-45f7-984d-6ff05884d16b" />
 
 
 ## Output:
-<img width="1600" height="900" alt="EMPD EXP 5(1)" src="https://github.com/user-attachments/assets/a1c250e4-e6fe-45f7-984d-6ff05884d16b" />
+<img width="1182" height="536" alt="Screenshot 2026-12-09 161257" src="https://github.com/user-attachments/assets/fbd0203b-a8cf-47c9-8684-d1e804ade4f0" />
 
 ### Name: JAYAKUMAR
 ### Register Number: 26019389
